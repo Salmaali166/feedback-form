@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback form</title>
+</head>
+<body>
+    <h1>website form</h1>
+
+   <form>
+
+      <fieldset>
+          <legend>personal info </legend>
+
+           <label>
+              name : <input type="text" name="name" required>
+           </label><br><br>
+
+           <label>
+              email : <input type="email" name="email" required>
+           </label><br>
+      </fieldset>
+
+
+      <fieldset>
+         <legend>your feedback</legend><br>
+
+         <label >
+         <input type="radio" name="rating" value="good" required> Good
+         </label>
+
+         <label >
+         <input type="radio" name="rating" value="average" required> Average
+         </label>
+
+         <label >
+         <input type="radio" name="rating" value="bad" required> bad
+         </label><br>
+
+         <label >comments :0</label><br>
+         <textarea name="comments" minlength="10" required></textarea>
+      </fieldset>
+
+      <button type="submit">submit feedback</button>
+      <button type="reset">reset form</button>
+
+   </form>
+
+   <h2>thank you for your feedback!</h2>
+   <video src="thank_you.mp4" controls autoplay width="500"></video>
+
+    
+</body>
+</html>
